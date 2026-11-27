@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rida Khadim — Maison d’édition et librairie au Sénégal.">
+    <title>Rida Khadim | Éditions & Librairie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+
+    <header class="header">
+        <div class="container header-contenu">
+            <a href="#accueil" class="logo" aria-label="Accueil Rida Khadim">
+                <img src="images/logo.png" alt="Rida Khadim">
+                <span>RIDA KHADIM</span>
+            </a>
+
+            <form class="recherche" id="form-recherche" role="search">
+                <input type="search" id="recherche" placeholder="Rechercher un livre...">
+                <button type="button" class="effacer-recherche" id="effacer-recherche" aria-label="Effacer la recherche" hidden>×</button>
+                <button type="submit" aria-label="Lancer la recherche">
+                    <span>Rechercher</span>
+                </button>
+            </form>
+
+            <button class="panier" id="ouvrir-panier" type="button" aria-label="Ouvrir le panier">
+                <span class="icone-panier" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 8H6"></path>
+                        <circle cx="10" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                    </svg>
+                </span>
+                <span class="panier-text">
+                    <small>Votre panier</small>
+                    <strong id="total-panier">0 FCFA</strong>
+                </span>
+                <span class="nombre-panier" id="nombre-panier">0</span>
+            </button>
+        </div>
+
+        <nav class="menu" aria-label="Navigation principale">
+            <div class="container menu-contenu">
+                <a class="actif" href="#accueil">Accueil</a>
+                <a href="#edition">Notre maison</a>
+                <a href="#catalogue">Nos ouvrages</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banniere" id="accueil">
+            <div class="container banniere-contenu">
+                <div class="banniere-texte">
+                    <span class="surtitre">Maison d’édition sénégalaise</span>
+                    <h1>Des ouvrages qui portent les idées <em>plus loin.</em></h1>
+                    <p>Découvrez une sélection de livres choisis pour éclairer, inspirer et accompagner chaque lecteur.</p>
+                    <div class="banniere-actions">
+                        <a href="#catalogue" class="bouton">Découvrir nos livres</a>
+                        <a href="#edition" class="bouton bouton-secondaire">Notre histoire</a>
+                    </div>
+                </div>
+                <div class="banniere-visuel">
+                    <figure class="livre-vedette">
+                        <img src="images/daam.jpg" alt="Couverture du livre TOUBA — Destin d’une ville monde" fetchpriority="high">
+                        <figcaption><span>À découvrir</span><strong>Notre sélection de livres</strong></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="barre-avantages" aria-label="Nos engagements">
+            <div class="container avantages">
+                <div><strong>Contenu rigoureux</strong><span>Des ouvrages sélectionnés</span></div>
+                <div><strong>Édition locale</strong><span>Une maison sénégalaise</span></div>
+                <div><strong>Commande directe</strong><span>Réponse rapide sur WhatsApp</span></div>
+            </div>
+        </section>
+
+        <section id="edition" class="section section-edition">
+            <div class="container">
+                <div class="entete-section entete-section-centree">
+                    <span class="surtitre sombre">À propos de nous</span>
+                    <h2>L’excellence au service du savoir</h2>
+                    <p>Une maison d’édition attachée à la qualité éditoriale, à la clarté et à l’accès au savoir.</p>
+                </div>
+
+                <div class="edition-valeurs">
+                    <article class="valeur">
+                        <img class="valeur-image" src="images/daam.jpg" alt="Exemple de publication Rida Khadim">
+                        <span class="numero">01</span>
+                        <h3>Une publication soignée</h3>
+                        <p>Du contenu à la mise en page, chaque ouvrage bénéficie d’une attention exigeante.</p>
+                    </article>
+                    <article class="valeur">
+                        <img class="valeur-image" src="images/modeles.jpg" alt="Exemple de savoir accessible">
+                        <span class="numero">02</span>
+                        <h3>Un savoir accessible</h3>
+                        <p>Des textes clairs, utiles et pensés pour accompagner tous les lecteurs.</p>
+                    </article>
+                    <article class="valeur">
+                        <img class="valeur-image" src="images/viatiques.jpg" alt="Exemple d’accompagnement client">
+                        <span class="numero">03</span>
+                        <h3>Un achat accompagné</h3>
+                        <p>Une commande simple, personnelle et confirmée directement avec notre équipe.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogue" class="section section-catalogue">
+            <div class="container">
+                <div class="entete-section entete-boutique">
+                    <div>
+                        <span class="surtitre sombre">Notre sélection</span>
+                        <h2>Livres disponibles</h2>
+                    </div>
+                    <p>Explorez nos ouvrages par catégorie.</p>
+                </div>
+
+                <div class="catalogue-outils">
+                    <div class="filtres" id="filtres" aria-label="Filtrer le catalogue"></div>
+                    <p class="compteur-resultats" id="compteur-resultats" aria-live="polite"></p>
+                </div>
+                <div class="grille" id="grille-livres" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-contact">
+            <div class="container contact-grille">
+                <div class="contact-introduction">
+                    <span class="surtitre sombre">Restons en contact</span>
+                    <h2>Une question ? Notre équipe vous répond.</h2>
+                    <p>Contactez-nous pour vos commandes, vos questions éditoriales ou toute demande particulière.</p>
+                </div>
+                <div class="contact-cartes">
+                    <a class="carte-contact" href="https://maps.google.com/?q=Dakar,Sénégal" target="_blank" rel="noopener">
+                        <span class="contact-icone">⌖</span>
+                        <div><small>Notre adresse</small><strong>Dakar, Sénégal</strong></div>
+                    </a>
+                    <a class="carte-contact" href="tel:+221776222250">
+                        <span class="contact-icone">☎</span>
+                        <div><small>Nous appeler</small><strong>+221 77 622 22 50</strong></div>
+                    </a>
+                    <a class="carte-contact" href="mailto:contact@ridalkhadim.com">
+                        <span class="contact-icone">✉</span>
+                        <div><small>Nous écrire</small><strong>contact@ridalkhadim.com</strong></div>
+                    </a>
+                    <a class="carte-contact carte-whatsapp" href="https://wa.me/221776222250?text=Bonjour%20Rida%20Khadim%2C%20je%20souhaite%20discuter%20avec%20vous." target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp au 77 622 22 50">
+                        <span class="contact-icone whatsapp-icone" aria-hidden="true">
+                            <svg viewBox="0 0 32 32" width="22" height="22" role="img">
+                                <path fill="currentColor" d="M16.04 3C8.88 3 3.05 8.82 3.05 15.98c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75a13 13 0 0 0 6.36 1.64h.01C23.2 28.89 29 23.07 29 15.98S23.2 3 16.04 3Zm7.55 18.06c-.32.9-1.88 1.72-2.61 1.83-.67.1-1.54.14-2.49-.15-.57-.18-1.31-.43-2.25-.84-3.96-1.71-6.54-5.7-6.74-5.96-.2-.27-1.61-2.14-1.61-4.08 0-1.94 1.02-2.89 1.38-3.29.36-.4.79-.5 1.05-.5h.76c.24.01.57-.09.89.68.32.77 1.1 2.68 1.2 2.88.1.2.16.43.03.69-.13.27-.2.43-.4.66-.2.23-.42.52-.6.7-.2.2-.41.41-.18.8.23.4 1.02 1.68 2.19 2.72 1.5 1.34 2.77 1.75 3.16 1.95.4.2.63.17.86-.1.23-.27 1-1.17 1.27-1.57.27-.4.53-.33.89-.2.36.13 2.28 1.08 2.68 1.28.39.2.65.3.75.47.1.17.1.96-.22 1.86Z"/>
+                            </svg>
+                        </span>
+                        <div><small>WhatsApp</small><strong>+221 77 622 22 50</strong></div>
+                        <span class="fleche-whatsapp" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-contenu">
+            <div class="footer-marque">
+                <img src="images/logo.png" alt="Rida Khadim">
+                <p>Éditions et librairie au service du savoir, de la culture et de l’apprentissage.</p>
+            </div>
+            <div>
+                <h3>Découvrir</h3>
+                <a href="#edition">Notre maison</a>
+                <a href="#catalogue">Nos ouvrages</a>
+                <a href="#contact">Nous contacter</a>
+            </div>
+            <div>
+                <h3>Informations</h3>
+                <span>Dakar, Sénégal</span>
+                <span>Lun. — Sam. : 9h — 18h</span>
+                <span>Livraison disponible</span>
+            </div>
+        </div>
+        <div class="container copyright">
+            <span>© <span id="annee"></span> Rida Khadim. Tous droits réservés.</span>
+            <a href="#accueil">Retour en haut ↑</a>
+        </div>
+    </footer>
+
+    <div class="panier-fond" id="panier-fond"></div>
+    <aside class="panier-panneau" id="panier-panneau" aria-label="Panier" aria-hidden="true">
+        <div class="panier-entete">
+            <div>
+                <small>Votre sélection</small>
+                <h2>Mon panier</h2>
+            </div>
+            <button type="button" id="fermer-panier" aria-label="Fermer le panier">×</button>
+        </div>
+        <div class="panier-liste" id="panier-liste"></div>
+        <div class="panier-pied">
+            <div class="total-ligne"><span>Total</span><strong id="total-commande">0 FCFA</strong></div>
+            <button class="bouton bouton-large" id="commander" type="button">Commander sur WhatsApp</button>
+            <a class="bouton bouton-large bouton-sans-whatsapp" href="commande.html">Commander sans WhatsApp</a>
+        </div>
+    </aside>
+
+    <a class="whatsapp" href="https://wa.me/221776222250?text=Bonjour%20Rida%20Khadim%2C%20je%20souhaite%20discuter%20avec%20vous." target="_blank" rel="noopener" aria-label="Discuter avec Rida Khadim sur WhatsApp">
+        <svg viewBox="0 0 32 32" width="30" height="30" role="img" aria-hidden="true">
+            <path fill="currentColor" d="M16.04 3C8.88 3 3.05 8.82 3.05 15.98c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75a13 13 0 0 0 6.36 1.64h.01C23.2 28.89 29 23.07 29 15.98S23.2 3 16.04 3Zm7.55 18.06c-.32.9-1.88 1.72-2.61 1.83-.67.1-1.54.14-2.49-.15-.57-.18-1.31-.43-2.25-.84-3.96-1.71-6.54-5.7-6.74-5.96-.2-.27-1.61-2.14-1.61-4.08 0-1.94 1.02-2.89 1.38-3.29.36-.4.79-.5 1.05-.5h.76c.24.01.57-.09.89.68.32.77 1.1 2.68 1.2 2.88.1.2.16.43.03.69-.13.27-.2.43-.4.66-.2.23-.42.52-.6.7-.2.2-.41.41-.18.8.23.4 1.02 1.68 2.19 2.72 1.5 1.34 2.77 1.75 3.16 1.95.4.2.63.17.86-.1.23-.27 1-1.17 1.27-1.57.27-.4.53-.33.89-.2.36.13 2.28 1.08 2.68 1.28.39.2.65.3.75.47.1.17.1.96-.22 1.86Z"/>
+        </svg>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

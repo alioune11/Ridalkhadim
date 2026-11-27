@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration | Rida Khadim</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="page-admin">
+    <aside class="admin-sidebar">
+        <img src="images/logo.png" alt="Rida Khadim">
+        <h2>Administration</h2>
+        <nav>
+            <button class="admin-nav actif" data-page="livres">Livres</button>
+            <button class="admin-nav" data-page="commandes">Commandes</button>
+            <a href="index.html">Voir le site</a>
+        </nav>
+    </aside>
+
+    <main class="admin-main">
+        <header class="admin-entete">
+            <div>
+                <span class="surtitre sombre">Tableau de bord</span>
+                <h1 id="titre-admin">Gestion des livres</h1>
+            </div>
+        </header>
+
+        <section id="section-livres" class="admin-section">
+            <form id="form-livre" class="form-livre">
+                <input type="hidden" id="livre-id">
+                <div class="champ"><label for="livre-titre">Titre</label><input id="livre-titre" required></div>
+                <div class="champ"><label for="livre-categorie">Catégorie</label><input id="livre-categorie" required></div>
+                <div class="champ"><label for="livre-prix">Prix</label><input id="livre-prix" type="number" min="0" required></div>
+                <div class="champ champ-large"><label for="livre-description">Description</label><input id="livre-description" required></div>
+                <div class="champ champ-large"><label for="livre-image">Chemin de l’image</label><input id="livre-image" placeholder="images/nom-fichier.jpg" required></div>
+                <button type="submit" class="bouton" id="bouton-livre">Ajouter le livre</button>
+                <button type="button" class="bouton bouton-neutre" id="annuler-livre" hidden>Annuler</button>
+            </form>
+            <div class="tableau-wrapper">
+                <table class="tableau-admin"><thead><tr><th>Image</th><th>Titre</th><th>Catégorie</th><th>Prix</th><th>Actions</th></tr></thead><tbody id="liste-livres-admin"></tbody></table>
+            </div>
+        </section>
+
+        <section id="section-commandes" class="admin-section" hidden>
+            <div class="tableau-wrapper">
+                <table class="tableau-admin"><thead><tr><th>Référence</th><th>Client</th><th>Téléphone</th><th>Total</th><th>Statut</th><th>Date</th></tr></thead><tbody id="liste-commandes-admin"></tbody></table>
+            </div>
+        </section>
+    </main>
+    <script src="js/admin.js"></script>
+</body>
+</html>
