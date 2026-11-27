@@ -1,0 +1,55 @@
+.page-commande { background: #f5f1e9; }
+.commande-page { max-width: 1080px; margin: 0 auto; padding: 40px 20px; }
+.retour-site { display: inline-block; margin-bottom: 25px; color: var(--principal); text-decoration: none; font-weight: 700; }
+.commande-grille { display: grid; grid-template-columns: 1.2fr .8fr; gap: 30px; align-items: start; }
+.commande-formulaire, .resume-commande { background: #fff; border: 1px solid #e5e0d6; border-radius: 8px; padding: 30px; }
+.commande-formulaire h1, .resume-commande h2 { color: var(--principal); font-family: "Playfair Display", serif; }
+.commande-formulaire form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+.champ { display: flex; flex-direction: column; gap: 7px; }
+.champ label { color: var(--principal); font-size: .88rem; font-weight: 700; }
+.champ input, .champ textarea { width: 100%; border: 1px solid #dcd6ca; border-radius: 5px; padding: 11px 12px; font: inherit; outline: none; }
+.champ input:focus, .champ textarea:focus { border-color: var(--accent); }
+.champ textarea { resize: vertical; }
+#form-commande .champ:nth-last-child(2), #form-commande .bouton { grid-column: 1 / -1; }
+.resume-commande { position: sticky; top: 20px; }
+.resume-ligne { display: flex; justify-content: space-between; gap: 15px; padding: 12px 0; border-bottom: 1px solid #eee7dc; }
+.resume-ligne span { max-width: 220px; }
+.resume-ligne strong { white-space: nowrap; }
+.total-ligne { display: flex; justify-content: space-between; margin-top: 18px; color: var(--principal); font-size: 1.15rem; }
+
+.page-admin { min-height: 100vh; display: grid; grid-template-columns: 230px 1fr; background: #f4f2ec; }
+.admin-sidebar { min-height: 100vh; background: var(--principal); color: #fff; padding: 28px 20px; }
+.admin-sidebar img { width: 76px; height: 76px; object-fit: cover; border-radius: 50%; }
+.admin-sidebar h2 { margin: 14px 0 28px; font-family: "Playfair Display", serif; }
+.admin-sidebar nav { display: flex; flex-direction: column; gap: 8px; }
+.admin-nav, .admin-sidebar a { width: 100%; border: 0; border-radius: 5px; background: transparent; color: #dbe3ed; padding: 12px 14px; font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.admin-nav.actif, .admin-nav:hover, .admin-sidebar a:hover { background: rgba(255,255,255,.1); color: #fff; }
+.admin-main { min-width: 0; padding: 35px; }
+.admin-entete { display: flex; align-items: center; margin-bottom: 25px; }
+.admin-entete h1 { color: var(--principal); font-family: "Playfair Display", serif; }
+.admin-section { background: #fff; border: 1px solid #e5e0d6; border-radius: 8px; padding: 24px; }
+.form-livre { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 22px; }
+.form-livre .champ-large { grid-column: span 2; }
+.bouton-neutre { background: #6d7480; border-color: #6d7480; }
+.tableau-wrapper { overflow-x: auto; }
+.tableau-admin { width: 100%; border-collapse: collapse; }
+.tableau-admin th, .tableau-admin td { border-bottom: 1px solid #ece7dd; padding: 12px; text-align: left; }
+.tableau-admin th { color: var(--principal); background: #faf8f4; }
+.table-admin-image { width: 55px; height: 70px; object-fit: cover; }
+.action-admin { border: 0; border-radius: 4px; padding: 7px 9px; margin-right: 5px; cursor: pointer; }
+.action-admin.editer { background: #e8eef5; color: var(--principal); }
+.action-admin.supprimer { background: #fde8e8; color: #a52d2d; }
+.statut { border: 0; border-radius: 20px; padding: 7px 10px; background: #fff3d7; color: #7a5a16; }
+
+@media (max-width: 800px) {
+    .commande-grille, .page-admin { grid-template-columns: 1fr; }
+    .resume-commande { position: static; }
+    .commande-formulaire form, .form-livre { grid-template-columns: 1fr; }
+    #form-commande .champ:nth-last-child(2), #form-commande .bouton, .form-livre .champ-large { grid-column: auto; }
+    .page-admin { display: block; }
+    .admin-sidebar { min-height: auto; display: flex; align-items: center; gap: 12px; }
+    .admin-sidebar img { width: 48px; height: 48px; }
+    .admin-sidebar h2 { display: none; }
+    .admin-sidebar nav { margin-left: auto; flex-direction: row; }
+    .admin-main { padding: 20px 14px; }
+}
